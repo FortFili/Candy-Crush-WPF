@@ -12,31 +12,35 @@ namespace Candy_Crush
         private bool bloccata;
         private int punteggio;
 
+        public Caramella(string coloreCaramella)
+        {
+            this.coloreCaramella = coloreCaramella;
+        }
 
-        void setColoreCaramella(String colore)
+        public void setColoreCaramella(String colore)
         {
             this.coloreCaramella = colore;
         }
 
-        void setBloccata(bool bloccata)
+        public void setBloccata(bool bloccata)
         {
             this.bloccata = bloccata;
         }
 
-        void setPunteggio(int punteggio)
+        public void setPunteggio(int punteggio)
         {
             this.punteggio = punteggio;
         }
 
-        bool getIsBloccata()
+        public bool getIsBloccata()
         {
             return bloccata;
         }
-        int getPunteggio()
+        public int getPunteggio()
         {
             return punteggio;
         }
-        String getColoreCaramella()
+        public String getColoreCaramella()
         {
             return this.coloreCaramella;
         }
